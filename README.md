@@ -222,7 +222,9 @@ If you like to tinker, there are [developer tools](https://furey.github.io/freet
 
 ## Freetvarr
 
-[Freetvarr](https://github.com/furey/freetvarr) is my other TV project. It runs on a home server and records free-to-air TV into a media library for Plex, Jellyfin or Kodi. It can use a Freetvbox as its tuner and recorder, with or without a TV attached. See [Use with Freetvarr](https://furey.github.io/freetvbox/freetvarr).
+[Freetvarr](https://github.com/furey/freetvarr) is my other TV project. It runs on a home server and records free-to-air TV into a media library for Plex, Jellyfin or Kodi. It can use a Freetvbox as its tuner and recorder, with or without a TV attached.
+
+See [Use with Freetvarr](https://furey.github.io/freetvbox/freetvarr).
 
 ## Uninstall
 
