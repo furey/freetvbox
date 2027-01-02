@@ -13,6 +13,9 @@ const main = () => withChromePage(async (page) => {
   await openForPrint({ page, path: 'games' })
   await page.evaluate(`(${layOutGamePad})()`)
   await savePicture({ page, name: 'game-pad-print' })
+  await openForPrint({ page, path: 'games' })
+  await page.evaluate(`(${layOutTwoPlayers})()`)
+  await savePicture({ page, name: 'two-players-print' })
 })
 
 const ARROWS = ['up', 'down', 'left', 'right'].map((arrow) => ({ arrow }))
@@ -49,6 +52,14 @@ const savePicture = async ({ page, name }) => {
 
 const layOutGamePad = () => {
   const picture = document.querySelector('.controller')
+  document.body.replaceChildren(picture)
+  document.body.style.background = '#fff'
+  picture.classList.add('print-picture')
+  picture.style.cssText = 'width: 680px; margin: 0'
+}
+
+const layOutTwoPlayers = () => {
+  const picture = document.querySelector('.two-players')
   document.body.replaceChildren(picture)
   document.body.style.background = '#fff'
   picture.classList.add('print-picture')

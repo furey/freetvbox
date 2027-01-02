@@ -68,7 +68,7 @@ Get around the course in as few strokes as you can.
 
 Aim with Left and Right, or Up and Down for small changes. Press OK when the power bar reaches the strength you want, and go gently near the cup. Normal and Hard put more obstacles in the way.
 
-Press OK on the intro screen, then choose One player or Two players. Two players take turns on the same hole, one stroke each, for 9 holes. Player 1 has the white ball and Player 2 has the blue one. Each player chooses a difficulty, and the fewest strokes over par wins. One remote or game pad is enough: pass it on after each stroke. With two game pads, each pad plays its own ball.
+Press OK on the intro screen, then choose One player or Two players. Two players take turns on the same hole, one stroke each, for 9 holes. Player 1 has the white ball and Player 2 has the blue one. Each player chooses a difficulty, and the fewest strokes over par wins. One remote or game pad is enough: pass it on after each stroke. With [two game pads](#two-players), each pad plays its own ball.
 
 ## Racer
 
@@ -279,7 +279,7 @@ The pictures are drawings, not screenshots of the games.
 
 ## Game pads
 
-A Bluetooth game pad works in the menus, the built-in games and your own games. The 8BitDo Micro is the only one tested with Freetvbox so far. It's relatively cheap and fits small hands.
+A Bluetooth game pad works in the menus, the built-in games and your own games. You can pair [a second one](#two-players) for two players. The 8BitDo Micro is the only one tested with Freetvbox so far. It's relatively cheap and fits small hands.
 
 <GameController href="https://www.amazon.com.au/dp/B0CDG5HCCH?tag=freetvarr-22" alt="A pocket game controller with a cross pad on the left, four round buttons on the right, and a heart-shaped Home button in the middle." />
 
@@ -309,9 +309,11 @@ In your own games on an 8BitDo or Switch pad, + is Start and − is Select, and 
 
 ### Two players
 
-You can pair two game pads. Your own NES, Super Nintendo, Mega Drive, Master System, PlayStation and Atari 2600 games for two players then have a Player 1 and a Player 2. [Mini golf](#mini-golf) is for two players too, and the other built-in games are for one player.
+You can pair two game pads. Your own NES, Super Nintendo, Mega Drive, Master System, PlayStation and Atari 2600 games for two players then have a Player 1 and a Player 2. Freetvbox's [Mini golf](#mini-golf) has a two-player mode too, and two-player modes are being considered for its other games.
 
-1. On the Game pad page, press Green ● to pair the second pad.
+<TwoPlayers alt="A TV with Mini golf for two players, a white ball and a blue ball near the hole, and two blue game pads in front. The left pad is Player 1 with the white ball, and the right pad is Player 2 with the blue ball." />
+
+1. In Settings › Games › Game pad, press Green ● to pair a second.
 2. Press L or R on a pad to see which row it is.
 3. Press Yellow ● to swap Player 1 and Player 2.
 

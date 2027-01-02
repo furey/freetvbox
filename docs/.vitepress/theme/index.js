@@ -9,6 +9,7 @@ import NavWordmark from './NavWordmark.vue'
 import ServiceModeKeys from './ServiceModeKeys.vue'
 import SourceCard from './SourceCard.vue'
 import TvFrame from './TvFrame.vue'
+import TwoPlayers from './TwoPlayers.vue'
 import { realignHashAfterReflow } from './hashRealign.js'
 import './custom.css'
 
@@ -44,6 +45,7 @@ export default {
     app.component('ServiceModeKeys', ServiceModeKeys)
     app.component('SourceCard', SourceCard)
     app.component('TvFrame', TvFrame)
+    app.component('TwoPlayers', TwoPlayers)
   },
   setup: () => {
     const { isDark } = useData()

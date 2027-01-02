@@ -5,7 +5,7 @@
     "MD024": { "siblings_only": true },
     "MD025": { "front_matter_title": "" },
     "MD028": false,
-    "MD033": { "allowed_elements": ["a", "br", "div", "em", "h1", "img", "p", "picture", "source", "strong", "sub", "code", "kbd", "Diagram", "FilmPlayer", "GameController", "ServiceModeKeys"] },
+    "MD033": { "allowed_elements": ["a", "br", "div", "em", "h1", "img", "p", "picture", "source", "strong", "sub", "code", "kbd", "Diagram", "FilmPlayer", "GameController", "ServiceModeKeys", "TwoPlayers"] },
     "MD036": false,
     "MD041": false,
     "MD051": false

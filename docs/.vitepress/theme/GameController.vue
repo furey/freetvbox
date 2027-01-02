@@ -32,7 +32,7 @@ const crossPoints = (y) => [
       <defs>
         <linearGradient id="controller-shade" x1="0" y1="0" x2="0" y2="1">
           <stop offset="0" class="shade-top" />
-          <stop offset="0.5" stop-color="#5b6be0" />
+          <stop offset="0.5" stop-color="#5f8ad6" />
           <stop offset="1" class="shade-bottom" />
         </linearGradient>
       </defs>
@@ -102,10 +102,10 @@ const crossPoints = (y) => [
 
 <style scoped>
 .controller {
-  --shade-top: #7381ea;
-  --shade-bottom: #4a59c8;
+  --shade-top: #7aa1e6;
+  --shade-bottom: #4b76c3;
   --shoulder: #a9b0c6;
-  --edge: #33408f;
+  --edge: #34548f;
   --face: #f6f7fa;
   display: block;
   max-width: 680px;
@@ -113,10 +113,10 @@ const crossPoints = (y) => [
 }
 
 .dark .controller {
-  --shade-top: #6b79e4;
-  --shade-bottom: #4552bd;
+  --shade-top: #7299df;
+  --shade-bottom: #466fb9;
   --shoulder: #aeb3c4;
-  --edge: #1e255c;
+  --edge: #1f3358;
   --face: #eceef4;
 }
 
@@ -147,12 +147,12 @@ svg {
 .light,
 .small rect,
 .small path {
-  fill: #1a2260;
+  fill: #16294d;
 }
 
 .small circle {
-  fill: #6675e6;
-  stroke: #2c3793;
+  fill: #6f98e0;
+  stroke: #34548f;
   stroke-width: 2.5;
 }
 
@@ -176,7 +176,7 @@ svg {
 .button .face circle { fill: var(--face); }
 
 .button text {
-  fill: #3d466f;
+  fill: #33456b;
   font-size: 22px;
   font-weight: 600;
   text-anchor: middle;
