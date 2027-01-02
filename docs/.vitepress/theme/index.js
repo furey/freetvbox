@@ -3,6 +3,7 @@ import { useData, useRoute } from 'vitepress'
 import { h, onMounted, watch } from 'vue'
 import Diagram from './Diagram.vue'
 import FilmPlayer from './FilmPlayer.vue'
+import FreetvarrDemo from './FreetvarrDemo.vue'
 import GameController from './GameController.vue'
 import HeroGlow from './HeroGlow.vue'
 import NavWordmark from './NavWordmark.vue'
@@ -41,6 +42,7 @@ export default {
   enhanceApp: ({ app }) => {
     app.component('Diagram', Diagram)
     app.component('FilmPlayer', FilmPlayer)
+    app.component('FreetvarrDemo', FreetvarrDemo)
     app.component('GameController', GameController)
     app.component('ServiceModeKeys', ServiceModeKeys)
     app.component('SourceCard', SourceCard)

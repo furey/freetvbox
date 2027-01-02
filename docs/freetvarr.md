@@ -5,6 +5,8 @@ description: Let Freetvarr on your home server use Freetvbox as its tuner and re
 
 # Use with Freetvarr
 
+<FreetvarrDemo />
+
 [Freetvarr](https://github.com/furey/freetvarr) is my other TV project. It runs on a home server such as a NAS, puts your recordings in a media library for Plex, Jellyfin or Kodi, and lets you watch live TV in any browser.
 
 Freetvarr normally needs its own TV tuner, but it can use the tuners and recorder in your Freetvbox, so there's nothing extra to buy. The box works the same as before, and you don't need Freetvarr to use it.
