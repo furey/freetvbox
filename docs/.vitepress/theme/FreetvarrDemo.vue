@@ -50,7 +50,7 @@ onUnmounted(() => {
 
 <template>
   <div class="browser">
-    <div class="browser__bar">
+    <div class="browser__bar screen-only">
       <span class="browser__dots" aria-hidden="true"><i></i><i></i><i></i></span>
       <span class="browser__address" aria-hidden="true">http://freetvarr.lan</span>
       <button
